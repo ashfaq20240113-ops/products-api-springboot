@@ -20,4 +20,5 @@ public class Product {
     public String getName() { return name; }
     public double getPrice() { return price; }
 
+    //Practice commit for step 27
 }
